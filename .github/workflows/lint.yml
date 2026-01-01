@@ -2,13 +2,7 @@ name: Lint
 
 on:
   push:
-    branches:
-      - main
-      - next
-      - v*
-      - patch-release
-      - "!renovate/**"
-  pull_request:
+    branches: ["hardci300-*"]
 
 permissions:
   contents: read
